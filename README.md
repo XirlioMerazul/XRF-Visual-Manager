@@ -9,18 +9,26 @@ The setup comes with 4/5 of my custom made LUTs (1 LUT has remained open for the
 This is an AI assisted project.  After figuring out stuff myself for the initial year and a half of this project, the AI has helped me implement techniques, troubleshoot and fix issues which would've taken far longer to address with my limited time and resources. While people may not like AI in general, it helps speed up progress as a tool.
 
 What you require to get this running: 
+
 Reshade + the game of your choice.
 While ReShade 6.8.0 is the recommended version, any ReShade version past this should work fine. This includes ReShade versions with add-on support and add-ons like RenoDX or DLSS5NR related add-ons.
+
 NOTE: Best usage scenario is when you pair it up with something like RenoDX, however know that it's not mandatory, but it does give the best results.
+
 Install ReShade, select the game's API and drop the files in the same directory where ReShade was installed for your game. 
+
 Note that  DX10/11/12 and Vulkan were the only ones tested, it has not be tested on VR games as I do not own any VR hardware.
 
 
 Here are my reasons for creating this in the first place:
+
 I've been working with ReShade shaders and the creation of graphical presets and LUTs for the past 6-7 years (no pun intended). 
 Reshade shaders tank FPS, the more shader techniques you add, the more FPS you lose. While this shader does tank FPS, from my experience it tanks way less than the normal use of ReShade, which relies on multiple shaders. Not only that, but I have had a need for a  proper Multi-LUT setup for the longest time. Then there's the issue of technique/shader load order, which you no longer need to worry about, as this setup pretty much allows you to control everything without the need of priority loading any of the techniques.
+
 You can also bake your LUT directly with this shader, without the need of downloading any extras, this feature may be expanded upon in the future.
+
 NOTE: This is a work in progress and there are still some issues, most notably, the menu detection not working correctly or in some cases at all. Also note that most settings will require per-game tweaking of the parameters, depending on the game and on your screen's blacks, whites, contrast, etc.
+
 I have provided what I consider to currently be the best universal settings in general, for both visuals and performance, please consider tweaking the parameters according to your monitor settings and/or tastes in visuals.
 
 
