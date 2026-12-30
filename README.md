@@ -1,3 +1,7 @@
+
+<img width="1709" height="960" alt="XRF Visual Manager" src="https://github.com/user-attachments/assets/545347fa-387b-4c8e-8a3e-1345c3a22641" />
+
+
 WHAT IS THIS?
 
 XRF (Xirlio's Realistic Fantasy) Visual Manager is an almost obsessively tweaked Multi-LUT graphical setup, that's meant to replace multi-shader technique setups and alleviate some of the performance issues that come with them.
