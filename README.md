@@ -52,32 +52,32 @@ The shader has been tested on the following games, without issues:
 
   
 Features contained in this multi-technique shader (probably more to come):
-Master Strength – global blend with original frame
-Display nits – With SDR/HDR and gamma selection
-Depth setup – reversed / log / upside-down, far plane, FOV + depth/normal preview
-Depth repair  – attempts to automatically fix broken depth, based on user configuration
-Sky Save – depth-based sky protection (whole shader or lighting only) + mask debug
-Menu Detection – fades SSGI/Ambient on menus/loading screens (with freeze frame detection)
-White Balance (Temp / Tint)
-Scene Brightness – adjustable EV for bright/dark scenes (stacks with and on top of auto exposure)
-Adaptive Tonemap (Reinhard/Filmic + Auto Exposure)
-Pseudo-HDR local contrast
-Levels / Gamma / Exposure / Contrast / Highlights / Shadows / Whites / Blacks8-band Selective Color (Hue/Sat/Lum + range)
-Presence: Texture, Clarity (shadow/highlight split), Vibrance, Saturation (with protect)
-Technicolor dye look
-Multi-LUT (5 slots, independent strength/chroma/luma)
-Auto Color Correction (post-LUT global + local cast, Auto Levels)
-Color Calibration palettes (8 bands, mix or override)
-Ambient Light – dual-radius remove/add + colored sky/fill (auto-sample sky color)
-XRF SSGI – hemisphere GI rays, bounce, AO, emitters + sky light, denoise + temporal, reduced-res
-Bloom – mip-chain, threshold + hotspot detection (real lights only)
-Reflections – material-aware SSR (flatness/texture/wetness filters), thickness-tested rays, reduced-res
-DoF – multi-sample bokeh (circular/hex/oct), auto-focus, highlight boost, CoC debug
-Vignette – radius/stretch/curve, 4 blend modes, colorable
-Sharpen – unsharp + halo clamp, noise/depth masks
-LUT Bake overlay (export procedural grade)
-Clipping mask, luma curve, optional histogram
-Per-feature buffers: depth/normal, sky mask, CoC, SSGI, bloom, reflections, menu state, etc.
+- Master Strength – global blend with original frame
+- Display nits – With SDR/HDR and gamma selection
+- Depth setup – reversed / log / upside-down, far plane, FOV + depth/normal preview
+- Depth repair  – attempts to automatically fix broken depth, based on user configuration
+- Sky Save – depth-based sky protection (whole shader or lighting only) + mask debug
+- Menu Detection – fades SSGI/Ambient on menus/loading screens (with freeze frame detection)
+- White Balance (Temp / Tint)
+- Scene Brightness – adjustable EV for bright/dark scenes (stacks with and on top of auto exposure)
+- Adaptive Tonemap (Reinhard/Filmic + Auto Exposure)
+- Pseudo-HDR local contrast
+- Levels / Gamma / Exposure / Contrast / Highlights / Shadows / Whites / Blacks8-band Selective Color (Hue/Sat/Lum + range)
+- Presence: Texture, Clarity (shadow/highlight split), Vibrance, Saturation (with protect)
+- Technicolor dye look
+- Multi-LUT (5 slots, independent strength/chroma/luma)
+- Auto Color Correction (post-LUT global + local cast, Auto Levels)
+- Color Calibration palettes (8 bands, mix or override)
+- Ambient Light – dual-radius remove/add + colored sky/fill (auto-sample sky color)
+- XRF SSGI – hemisphere GI rays, bounce, AO, emitters + sky light, denoise + temporal, reduced-res
+- Bloom – mip-chain, threshold + hotspot detection (real lights only)
+- Reflections – material-aware SSR (flatness/texture/wetness filters), thickness-tested rays, reduced-res
+- DoF – multi-sample bokeh (circular/hex/oct), auto-focus, highlight boost, CoC debug
+- Vignette – radius/stretch/curve, 4 blend modes, colorable
+- Sharpen – unsharp + halo clamp, noise/depth masks
+- LUT Bake overlay (export procedural grade)
+- Clipping mask, luma curve, optional histogram
+- Per-feature buffers: depth/normal, sky mask, CoC, SSGI, bloom, reflections, menu state, etc.
 
 NOTE: SSGI medium recommended for performance reasons, do not go higher. The depth-buffer needs to be set up per game.
 
