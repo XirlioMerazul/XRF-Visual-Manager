@@ -57,6 +57,7 @@ The shader has been tested on the following games, without issues:
 - Days Gone
 - Mount & Blade II: Bannerlord
 - Yakuza 0
+- Hogwarts Legacy
 
   
 Features contained in this multi-technique shader (probably more to come):
